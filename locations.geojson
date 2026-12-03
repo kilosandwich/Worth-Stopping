@@ -15616,7 +15616,7 @@
         "street": "101 Centre St, Val Marie, SK S0N 2T0, Canada",
         "country": "CAN",
         "website": "https://www.pc.gc.ca/grasslands?utm_source=gmb&utm_medium=grasslands_west",
-        "description": "You'd think a name like Grasslands National Park would imply that this park is all flat grasslands - nope- it's all badlands. Stand on top of 70 mile Butte and see for yourself.",
+        "description": "You'd think a name like Grasslands National Park would imply that this park is all flat grasslands - nope- it's all badlands. Stand on top of 70 mile Butte and see for yourself. Like many Canadian parks, Grasslands is underdeveloped, so the greatest sights (like the Valley of 1000 Devils) require hiking.",
         "worth stopping": true,
         "park": true
       },
@@ -37533,6 +37533,106 @@
         "coordinates": [
           13.1893671,
           47.3133566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1873",
+        "name": "Dune du Pilat",
+        "street": "",
+        "country": "FRA",
+        "website": "https://www.bordeaux-tourism.co.uk/must-sees-around-bordeaux/pilat-dune",
+        "description": "The Dune of Pilat is endless ocean on one side, massive forest on the other, and a 370ft tall and 2 mile long sand dune in the middle. It's the tallest sand dune in Europe, and honestly the only actually tall one.",
+        "worth stopping": true,
+        "park": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2084362,
+          44.5975774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1874",
+        "name": "Aiguille du Midi",
+        "street": "",
+        "country": "FRA",
+        "website": "",
+        "description": "The the glacier covered Mont Blanc Mastiff contains the highest point in Western Europe (Mont Blanc, 15,774ft). Instead of hiking the perilous mountainside, you can take a cable car directly to the top of the Aiguille du Midi (12,605ft) and get a good view of the steep mountains from the very top.",
+        "worth stopping": true,
+        "park": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8869321,
+          45.8792188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1875",
+        "name": "Site d'Étretat",
+        "street": "",
+        "country": "FRA",
+        "website": "",
+        "description": "The chalk cliffs of Étretat are not nearly as tall as their twins across the channel at the White Cliffs of Dover (530ft), however these cliffs feature massive arches (230ft) that you can stride on the beach near, and dynamic stripes.",
+        "worth stopping": true,
+        "park": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1890106,
+          49.7038463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1876",
+        "name": "Muséum national d'histoire naturelle",
+        "street": "57 Rue Cuvier, 75005 Paris, France",
+        "country": "FRA",
+        "website": "https://www.mnhn.fr/",
+        "description": "Usually most natural history museums try to space out their collection to emphasize particular pieces. The National Museum of Natural History in France put all the skeletons together in one room so you have to look at bewildering and uncomfortable jumble of former creatures.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3562438,
+          48.8421295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1877",
+        "name": "Sanctuaires Notre-Dame de Lourdes",
+        "street": "1 Av. Mgr Théas, 65108 Lourdes, France",
+        "country": "FRA",
+        "website": "https://www.lourdes-france.com/",
+        "description": "While the Sanctuary of Our Lady of Lourdes is fabled for its healing water, it also looks like a fantasy-world, complete with unnecessary bridges, underground basilicas, and whimsical spires.",
+        "worth stopping": true,
+        "architecture": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0581584,
+          43.097462
         ]
       }
     }
