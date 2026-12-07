@@ -37635,6 +37635,107 @@
           43.097462
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1878",
+        "name": "Nelson-Atkins Museum of Art",
+        "street": "4525 Oak St, Kansas City, MO 64111",
+        "country": "USA",
+        "website": "https://www.nelson-atkins.org/",
+        "description": "The Nelson-Atkins Museum of Art was built as a monument to Kansas City itself, featuring elaborate panels depicting Kansas history and a building chock full of art and European architecture. Overall, the museum was deliberately build to mimic the Cleveland Museum of Art - and just like the CMA admission here is free.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.5811907,
+          39.0449106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1879",
+        "name": "Philadelphia Museum of Art",
+        "street": "2600 Benjamin Franklin Pkwy, Philadelphia, PA 19130",
+        "country": "USA",
+        "website": "https://www.philamuseum.org/",
+        "description": "The Philadelphia Museum of Art was developed as the capstone for the Fairmount Parkway - and hosts an impressive collection of art (240,000+ pieces) and armor. The museum was deliberately built to offer a commanding view of Philadelphia, which is also why the 1976 boxing film \"Rocky\" was shot here.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1813655,
+          39.9656613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1880",
+        "name": "National Gallery of Art (United States)",
+        "street": "Constitution Ave. NW, Washington, DC 20565",
+        "country": "USA",
+        "website": "https://www.nga.gov/",
+        "description": "The Capitol's art gallery got a late start compared to other art museums in the United States due to D.C. being a city in a swamp -  fortunately the National Gallery of Art was jumpstarted by billionaire/Treasury Secretary Andrew W. Mellon in 1937. You would think the American National Gallery would just be American painters - but nope, it's 75,000+ prints include the European stuff the rich Americans liked to buy.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0202254,
+          38.8913659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1881",
+        "name": "National Portrait Gallery",
+        "street": "8th St NW & G St NW, Washington, DC 20001",
+        "country": "USA",
+        "website": "https://npg.si.edu/",
+        "description": "The Smithsonian American Art Museum and the National Portrait Gallery both share the Old Patent Office Building, and together boast some of the most famous portraits in American history. Chances are if you've seen a portrait of an American in a textbook (ya know, the presididents), it's in this museum.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0229626,
+          38.8978793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1882",
+        "name": "White House",
+        "street": "1600 Pennsylvania Ave NW, Washington, DC 20500",
+        "country": "USA",
+        "website": "https://www.whitehouse.gov/visit/",
+        "description": "The executive mansion is the highest office of the most powerful nation on the planet, but it's also an extraordinary art gallery. Tours only cover part of the ground floor, and are required to be scheduled months in advance through your local congressman - and can be canceled last minute by the White House.",
+        "worth stopping": true,
+        "museum": true,
+        "architecture": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0362615,
+          38.897699
+        ]
+      }
     }
   ]
 }
