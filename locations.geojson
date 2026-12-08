@@ -37736,6 +37736,26 @@
           38.897699
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1883",
+        "name": "Museo Nacional de Arte de Cataluña",
+        "street": "Palau Nacional, Parc de Montjuïc, s/n, Sants-Montjuïc, 08038 Barcelona, Spain",
+        "country": "ESP",
+        "website": "https://www.museunacional.cat/",
+        "description": "The Palau Nacional hosting the National Art Museum of Catalonia was originally designed to be the centerpiece of the 1929 Barcelona International Exposition, meaning the building itself is a lavish display of Iberian optimism before the Great Depression and Spanish Civil War. The art museum section itself is mostly dedicated to Romanesque (11th-13th century) paintings and murals; as well as renaissance paintings from when the Spanish Empire was the wealthiest power on the planet.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1535849,
+          41.3686368
+        ]
+      }
     }
   ]
 }
