@@ -37756,6 +37756,107 @@
           41.3686368
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1884",
+        "name": "Nationalpark Jasmund",
+        "street": "",
+        "country": "DEU",
+        "website": "http://www.nationalpark-jasmund.de/",
+        "description": "There's a lot of white chalk cliffs in Europe other than the famous White Cliffs of Dover, Germany has Jasmund National Park which features 387ft tall chalk cliffs set among untouched beech forests. There are staircases to the bottom of the cliffs so you can experience how tall they are.",
+        "worth stopping": true,
+        "park": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6617401,
+          54.5733153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1885",
+        "name": "Møn Cliff",
+        "street": "Stengårdsvej 8, 4791 Borre, Denmark",
+        "country": "DNK",
+        "website": "",
+        "description": "Denmark has its own White Cliffs of Dover, with 420ft tall jagged cliffs that drop down into the cold Baltic Sea. There are staircases that will take you to the base of the cliffs, which will get you the best view at low-tide.",
+        "worth stopping": true,
+        "park": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5509325,
+          54.9660718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1886",
+        "name": "Bergpark Wilhelmshöhe",
+        "street": "Schlosspark 1, 34131 Kassel-Bad Wilhelmshöhe, Germany",
+        "country": "DEU",
+        "website": "https://museum-kassel.de/de/museen-schloesser-parks/unesco-welterbe-bergpark-wilhelmshoehe/schloss-wilhelmshoehe/weissensteinfluegel",
+        "description": "The nobility of the Landgravitate of Hesse-Kassel styled the grounds of their 1700s era palace (Schloss Wilhelmshöhe) with artificial Italian ruins; complete with artificial cascades, aqueducts, castle ruins, and a massive statue of Hercules.",
+        "worth stopping": true,
+        "park": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3942039,
+          51.3161578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1887",
+        "name": "August Horch Museum",
+        "street": "Audistraße 7, 08058 Zwickau-Pölbitz, Germany",
+        "country": "DEU",
+        "website": "https://www.horch-museum.de/",
+        "description": "This museum is filled with Horsch, Audi, and Trabants. August Horsch founded the German car manufacturer, Horsch AG, THE Luxury car manufacturer of pre-WW2 Germany. After being kicked out of his own company (much like Henry Ford and Ransom E. Olds) he went onto found Audi AG - better known today as Audi. Audi, Horsch, DKW and Wanderer-Werke combined during the Great Depression to form Auto Union AG, which was later split in half by the Soviets to form HQM Sachenring - the manufacturer of the East German Trabant.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.483827,
+          50.7331358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1888",
+        "name": "Auto & Traktor Museum",
+        "street": "Gebhardsweiler 1, 88690 Uhldingen-Mühlhofen, Germany",
+        "country": "DEU",
+        "website": "http://www.autoundtraktor.museum/",
+        "description": "Germans love overly complex machinery like tractors, and the Auto and Traktor museum is home to 200+ tractors and 150+ other historic vehicles scavenged from defunct automobile museums.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2568534,
+          47.729459
+        ]
+      }
     }
   ]
 }
