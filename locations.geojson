@@ -37857,6 +37857,106 @@
           47.729459
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1889",
+        "name": "Powerland Heritage Park",
+        "street": "3995 Brooklake Rd NE, Salem, OR 97303, United States",
+        "country": "USA",
+        "website": "https://antiquepowerland.com/",
+        "description": "14 small museums teamed together to form one really big museum dedicated to antique power equipment. Including the 33 streetcars of the Oregon Electric Railway Museum, the 75 trucks of the Pacific Northwest Truck Museum, the Northwest Vintage Car and Motorcycle Museum, the Antique Caterpillar Machinery Museum,  the Oregon Fire Service Museum, etc.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9789337,
+          45.0539689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1890",
+        "name": "British Motor Museum",
+        "street": "",
+        "country": "GBR",
+        "website": "https://www.britishmotormuseum.co.uk/",
+        "description": "The British Motor Industry Heritage trust had been collecting historical vehicles in its satellite campuses, then combined them in 1993 into one mega-campus. There's 400+ cars so you can see that the British truly did used to have an automotive industry. See cars from dead British manufacturers like Triumph, Wolseley, Morris, Leyland, Austin, etc.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4805734,
+          52.1887653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1891",
+        "name": "Coventry Transport Museum",
+        "street": "Millennium Place, Hales St, Coventry CV1 1JD, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.transport-museum.com/",
+        "description": "Coventry used to be one of the centers of British auto and motorcycle manufacturing (home of Jaguar, Triumph, Humber, Standard, Alvis), and the museum is a mausoleum to Coventry transportation. The museum notably has 240+ cars, 100+ motorcycles, and 200+ motorcycles, including the fastest land vehicles ever built - the Thrust2 and ThrustSSC; and some limousines that the British royal family used.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5098319,
+          52.4110219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1892",
+        "name": "National Motorcycle Museum (UK)",
+        "street": "Coventry Road, Bickenhill, Solihull B92 0EJ, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.nationalmotorcyclemuseum.co.uk/",
+        "description": "The British love of strict taxation and licensing meant that motorcycles occupied a strong niche in British transportation until 2001. The National Motorcycle Museum is home to 1000+ motorcycles covering 171 historical British motorcycles marques.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7074191,
+          52.4445367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1893",
+        "name": "Museo storico Alfa Romeo",
+        "street": "Viale Alfa Romeo, 20044 Arese MI, Italy",
+        "country": "ITA",
+        "website": "https://www.museoalfaromeo.com/",
+        "description": "Automobile manufacturer Alfa Romeo was established in 1906 as a subsidiary of Automobiles Darraq France, but was so successful that it became its own company. Alfa was bought by Fiat in 1986, and has hobbled along ever since.  Alfa-Romeo has historically toed the line between luxury and sports car, and 250+ vehicles are stored here - including the very silly looking 1911 ALFA Aerodinamica.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.046475,
+          45.5577343
+        ]
+      }
     }
   ]
 }
