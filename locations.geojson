@@ -37957,6 +37957,126 @@
           45.5577343
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1894",
+        "name": "Hovercraft Museum",
+        "street": "The Hovercraft Museum Daedalus Site Seafront Gate, Marine Parade W, Lee-on-the-Solent PO13 9NS, United Kingdom",
+        "country": "GBR",
+        "website": "https://hovercraft-museum.org/",
+        "description": "The Hovercraft Museum houses the largest collection of hovercrafts in the world (25 hovercrafts)- including the SR.N4 Princess Anne - the largest civilian hovercraft ever built. The modern hovercraft designed was invented in the United Kingdom, and the many islands and English channel means some hovercraft services still operate today.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2099428,
+          50.8080843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1895",
+        "name": "National Tramway Museum",
+        "street": "The National Tramway Museum, Cromford Rd, Crich, Matlock DE4 5DP, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.tramway.co.uk/",
+        "description": "The National Tramway Museum continues the international tradition of Tramway museums being anywhere but a tramway's natural habitat - in this case British railroading pioneer George Stephenson's limestone mine. The museum has built a streetscape for its 80+ tramcars and 1 bus.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4859635,
+          53.0897987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1896",
+        "name": "Chatham Historic Dockyard",
+        "street": "Main Gate Rd, Chatham ME4 4TZ, United Kingdom",
+        "country": "GBR",
+        "website": "https://thedockyard.co.uk/",
+        "description": "Chatham Dockyard was the Royal Navy's primary dockyard from 1567-1984, the historic slips and drydocks have been converted into a museum - featuring the 1878 Doterel-class sloop HMS Gannet, the WW2 era C-class destroyer HMS Cavalier, and the Cold War era Oberon-class submarine HMS Ocelot. There's also some  trains, even more boats, and a nuclear missile here.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5265492,
+          51.3954749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1897",
+        "name": "Science and Innovation Park",
+        "street": "Red Barn Lane, Swindon SN4 9LT, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.scienceinnovationpark.org.uk/",
+        "description": "The large science museums in the United Kingdom teamed up under the Science Museum Group to create an off-site storage facility out of an abandoned RAF facility- which means its warehouse after warehouse full of historically interesting artifacts. Because this isn't strictly a 'museum' you need to book a tour.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8121844,
+          51.5106047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1898",
+        "name": "London Transport Museum Depot",
+        "street": "118-120 Museum Way, Gunnersbury Ln, London W3 9BQ, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.ltmuseum.co.uk/visit/museum-depot",
+        "description": "The London Transportation Museum is small (it's in the middle of London), however their depot is a vast collection of London Underground trains, omnibuses, and buses. The depot's main purpose is to act as an archive/workshop, so tours are by group reservation only, or on the Open days only. \n's",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2814156,
+          51.5047681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1899",
+        "name": "Science Museum, London",
+        "street": "Exhibition Rd, South Kensington, London SW7 2DD, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.sciencemuseum.org.uk/",
+        "description": "England was the center of the Industrial Revolution and English inventors pioneered most modern technology until surpassed by the United States. The museum features 1814 Puffing Billy - the oldest surviving locomotive, an extensive clock museum, the mechanical computer which was the foundation of all modern computing(the difference engine), various engines and industrial equipment, and some rockets and the Apollo 10 capsule.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1766825,
+          51.4972236
+        ]
+      }
     }
   ]
 }
