@@ -16856,7 +16856,7 @@
         "street": "John Montagu Building, Beaulieu, Brockenhurst SO42 7ZN, United Kingdom",
         "country": "GBR",
         "website": "https://nationalmotormuseum.org.uk",
-        "description": "This is THE British car museum. Featuring 250+ cars from all of British history, including the vehicles from British media such a James Bond, Chitty Chitty Bang Bang, and Mr. Bean; a monorail, and vehicles from historical British automotive manufacturers.",
+        "description": "This is THE British car museum. Featuring 250+ cars from all of British history, including the vehicles the record setting Bluebird; vehicles from British media such a James Bond, Chitty Chitty Bang Bang, and Mr. Bean; a monorail, and vehicles from historical British automotive manufacturers.",
         "worth stopping": true,
         "museum": true
       },
@@ -17096,7 +17096,7 @@
         "street": "Edinburgh Castle Castlehill, Edinburgh EH1 2NG, United Kingdom",
         "country": "GBR",
         "website": "https://www.edinburghcastle.scot/",
-        "description": "This fortress built on top of an extinct volcano has been the center of power in Scotland for 1,100 years. Not only is it a fortress, but also a palace, National War Museum, and National War Memorial.",
+        "description": "This fortress built on top of an extinct volcano has been the center of power in Scotland for 1,100 years. Not only is it a fortress, but also a palace, National War Museum, and National War Memorial. It's popular - book tickets ahead of time.",
         "worth stopping": true,
         "museum": true
       },
@@ -38075,6 +38075,126 @@
         "coordinates": [
           -0.1766825,
           51.4972236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1900",
+        "name": "The Storr",
+        "street": "",
+        "country": "GBR",
+        "website": "",
+        "description": "The Isle of Skye is dotted with smooth and grassy  mountains - except for The Storr which has deteriorated into jagged formations - including the 160ft pinnacles known as The Old Man of Storr.",
+        "worth stopping": true,
+        "park": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.1750555,
+          57.5071362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1901",
+        "name": "Skara Brae",
+        "street": "Sandwick, Stromness KW16 3LR, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.historicenvironment.scot/visit-a-place/places/skara-brae/",
+        "description": "The 3180BC neolithic village of Skara Brae was built into the ground itself, and walkways allow tourists to peer down into the stone structures. There's a replica inside the museum that you can walk through an interact with. This is one of the oldest and most intact neolithic villages in Europe, and certainly one of the most remote.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3420089,
+          59.0488068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1902",
+        "name": "Jarlshof",
+        "street": "Sumburgh, Shetland ZE3 9JN, United Kingdom",
+        "country": "GBR",
+        "website": "59.8692029,-1.2911651",
+        "description": "Jarlshof started out as a neolithic settlement ~3200BC, the site was later built over with yet another settlement during the Iron Age (1200BC-550BC), and then again as a Norse settlement, and again as a Scottish castle. Today Jarlshof is a network of semi-subterranean structures and a castle ruin - and unlike Skara Brae they're much less restrictive about where you walk.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2911651,
+          59.8692029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1903",
+        "name": "The Orlando Auto Museum",
+        "street": "5250 International Dr, Orlando, FL 32819",
+        "country": "USA",
+        "website": "https://orlandoautomuseum.com/",
+        "description": "The Orlando Auto Museum converted a dying mall into quite possibly the largest auto museum in the world, with over 2,300+ vehicles. Including just about every James Bond car, The American Dream Limousine - the largest limousine ever built, and other various movie cars.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4476379,
+          28.4685343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1904",
+        "name": "Lakeland Motor Museum",
+        "street": "Old Blue Mill, Backbarrow, Ulverston LA12 8TA, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.lakelandmotormuseum.co.uk/",
+        "description": "Donald Campbell is the only person to set the records for speed on land and water, and perished nearby the Lakeland Motor Museum at Coniston Water. The Lakeland Motor Museum houses replicas of Donald and Malcolm Campbell's speed record setting vehicles, including the boats Bluebird K4, Bluebird K7, and the cars 1935 Bluebird, and 1996 Bluebird Electric 1.There's also some other cars here like the Peel P50 and Peel Trident",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9895652,
+          54.2591196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1905",
+        "name": "Isle of Man Motor Museum",
+        "street": "Motor Museum, Jurby, Isle of Man IM7 3BZ, Isle of Man",
+        "country": "GBR",
+        "website": "http://www.isleofmanmotormuseum.com/",
+        "description": "The small Isle of Man has had an outsized contribution to the motoring world due to the intense annual Isle of Man TT motorcycle race and its limit pushing microcars. The Isle of Man Motor Museum is therefore filled with 300+ motorcycles and 200+ cars, including the locally made Peel Engineering microcars. The Jurby Transportation museum is literally right next door and features even more vehicles (mostly buses).",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5229078,
+          54.359608
         ]
       }
     }
