@@ -38197,6 +38197,126 @@
           54.359608
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1906",
+        "name": "Statfold Country Park",
+        "street": "Statfold Country Park, Ashby Road, Tamworth B79 0BU, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.statfold.com/",
+        "description": "This is THE British Narrow gauge railway museum. Brake company chairman Graham Lee visited an Indonesian plantation and discovered historic narrow gauge locomotive rusting away - and began hording 100+ of them at his farm in Tamworth. The collection has been transformed into Statfold Country Park, which is also home to antique British rides  National Fairground Museum",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6425051,
+          52.6522901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1907",
+        "name": "Grampian Transport Museum",
+        "street": "Montgarrie Rd, Alford AB33 8AE, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.gtm.org.uk/",
+        "description": "Despite having only around 90 vehicles, the Grampian Transport Museum is the new home of the ridiculous vehicles from the BBC show Top Gear, including: an unkillable Toyota Hilux, a Nissan hardbody D21 that crossed the English Channel, the Hammerhead Eagle I-Thrust, the P45, and a Porsche 944 made into an ambulance.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7020143,
+          57.2330932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1908",
+        "name": "Scottish Vintage Bus Museum",
+        "street": "M 90 Commerce Park, Dunfermline KY12 0SJ, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.svbm.online/",
+        "description": "The Scottish Vintage Bus Museum includes a leisurely 171+ British buses, and some other vehicles too I guess.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4603658,
+          56.1115447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1909",
+        "name": "Remington Carriage Museum",
+        "street": "623 Main St, Cardston, AB T0K 0K0, Canada",
+        "country": "CAN",
+        "website": "https://remingtoncarriagemuseum.ca/",
+        "description": "The Remington Carriage Museum is home to 250+ carriages - making it the largest carriage museum in the world. Museum founder Don Remington traveled the world collecting carriages leading to a large international assortment of carriages - including those used by United States Presidents, British Royalty, Albertan Premiers, and Hollywood westerns.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.3058879,
+          49.1937015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1910",
+        "name": "Karrenmuseum",
+        "street": "Moerkantsebaan 52, 2910 Essen, Belgium",
+        "country": "BEL",
+        "website": "https://www.karrenmuseum.be/ons-verhaal.html",
+        "description": "Schoolteacher Alfrons Tireliren began hording carts in the 1950s as motorization made them obsolete, resulting in The Cart Museum with 300+ carts, wagons, and carriages.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4404502,
+          51.4581584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1911",
+        "name": "Reading Museum",
+        "street": "Blagrave St, Reading RG1 1QH, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.readingmuseum.org.uk/",
+        "description": "\"We have Bayeux Tapestry at home\" said the prestigious Leek Embroidery society in 1885 when they made a flawless replica of the 70 meter long Bayeux Tapestry. The Reading Museum also has an extensive collection of biscuits from Reading's prosperous biscuit industry.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.970045,
+          51.4570126
+        ]
+      }
     }
   ]
 }
