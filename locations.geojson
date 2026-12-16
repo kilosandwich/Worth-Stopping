@@ -38317,6 +38317,86 @@
           51.4570126
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1912",
+        "name": "Long Island Museum of American Art, History, and Carriages",
+        "street": "1200 NY-25A, Stony Brook, NY 11790",
+        "country": "USA",
+        "website": "http://longislandmuseum.org/",
+        "description": "The Long Island Museum used to be a small local museum, but began trucking historic local buildings on the museum grounds, and somehow ended up with one of the largest carriage collections in the United States (200+ vehicles) comprising American and European carriages.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1416084,
+          40.9120283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1913",
+        "name": "London Transport Museum",
+        "street": "London WC2E 7BB, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.ltmuseum.co.uk/",
+        "description": "London was the first city to implement urban rapid transit in 1863, and the London Transport Museum traces mass-transit history in London from the creation of the steam powered Metropolitan railway to the more modern 'tube', and the omnibus to the Routemaster. There's selections from every milestone of London (land) transport.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1216438,
+          51.5118068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1914",
+        "name": "Buckingham Palace",
+        "street": "London SW1A 1AA, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.rct.uk/visit/buckingham-palace",
+        "description": "Buckingham Palace is the official residence of the British Monarchy, and because the British Monarchy looted most of the world the art gallery (The King's Gallery) and carriage collection (The Royal Mews) here are immaculate. Buckingham Palace is popular, book ahead and prepare to spend oppulent prices.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1429227,
+          51.4999554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1915",
+        "name": "The D-Day Story",
+        "street": "Clarence Esplanade, Southsea, Portsmouth PO5 3NT, United Kingdom",
+        "country": "GBR",
+        "website": "https://theddaystory.com/",
+        "description": "Allied forces gathered in Britain in 1944 to conduct the largest amphibious assault of all time in Operation Overlord - landing 160,00 soldiers by sea in a single day. The D-Day Story is home to the last Landing Craft Tank HMLCT 7074, and features various tanks and other equipment in a well put-together museum describing the invasion.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.091039,
+          50.7800899
+        ]
+      }
     }
   ]
 }
