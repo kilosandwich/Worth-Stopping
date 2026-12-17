@@ -16796,7 +16796,7 @@
         "street": "Big Pit National Coal Museum, Pontypool NP4 9XP, United Kingdom",
         "country": "GBR",
         "website": "https://museum.wales/bigpit/",
-        "description": "This is the Welsh coal mining museum. Britain got a head start on the industrial revolution thanks to its generous coal deposits in mines just like this one. Tour an 1860 coal mine that operated until the end of coal mining in Britain and see machinery from all eras. You can't go into the mine itself here.",
+        "description": "This is the Welsh coal mining museum. Britain got a head start on the industrial revolution thanks to its generous coal deposits in mines just like this one. Tour an 1860 coal mine that operated until the end of coal mining in Britain and see machinery from all eras - you can even book a tour into the tunnels.",
         "worth stopping": true,
         "museum": true
       },
@@ -38395,6 +38395,46 @@
         "coordinates": [
           -1.091039,
           50.7800899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1916",
+        "name": "East Anglia Transport Museum",
+        "street": "Chapel Rd, Carlton Colville, Lowestoft NR33 8BL, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.eatm.co.uk/",
+        "description": "The East Anglia Transport Museum doesn't particularly excel as a bus museum (12 present), tram (10 present), trolley bus museum (16 present), or narrow-gauge railway museum (4 present); however it does enable riders to ride all of these types of vehicles in one place - rather than going to multiple museums. The East Anglia Transport Museum has built its own period-accurate streetscape.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.6868569,
+          52.4524743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1917",
+        "name": "Rhondda Heritage Park",
+        "street": "Rhondda Heritage Park, Coedcae Rd, South Wales CF37 2NP, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.rctcbc.gov.uk/EN/Tourism/RhonddaHeritagePark/Home.aspx",
+        "description": "A Welsh Coal Mining Experience at Rhondda Heritage Park will let you go properly underground just like Big Pit National Coal Museum. However, the mine here is older and ran for longer (1850-1983), than the museum at Big Pit.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3870927,
+          51.6106199
         ]
       }
     }
