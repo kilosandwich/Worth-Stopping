@@ -38437,6 +38437,106 @@
           51.6106199
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1918",
+        "name": "The Mo Sheringham Museum",
+        "street": "Lifeboat Plain, Sheringham NR26 8BG, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.sheringhammuseum.co.uk/",
+        "description": "The Sheringham Town Museum at the Mo contains one of the best collections of Royal National Lifeboat Institution lifeboats in the United Kingdom, featuring 5 lifeboats: the 1904 RNLB J C Madge, the 1936 RNLB Foresters Centenary, and the 1961 RNLB Machester Unity of Oddfellows. There's also 3 local fishing boats.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2130711,
+          52.9452123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1919",
+        "name": "Durdle Door",
+        "street": "",
+        "country": "GBR",
+        "website": "http://lulworth.com/",
+        "description": "Geologically speaking, the layer of Portland limestone making up the arch of the Durdle Door has been twisted sideways, looking like an upturned plate of grey contrasted against the stark 400ft chalk cliffs. This geographic oddity means you can actually get a good view of the white cliffs, and walk on the beaches.",
+        "worth stopping": true,
+        "park": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.276221,
+          50.621768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1920",
+        "name": "The Helicopter Museum",
+        "street": "Locking Moor Rd, Weston-super-Mare BS24 8PP, United Kingdom",
+        "country": "GBR",
+        "website": "https://helimuseum.com/",
+        "description": "The Helicopter Museum is unusual among helicopter museums in that it has extensive collections of helicopters (80+) from multiple countries: the United Kingdom, United States, the Soviet Union, France, Italy, and West Germany.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9313344,
+          51.3392321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1921",
+        "name": "Milestones Museum",
+        "street": "Basingstoke Leisure Park, Churchill Way West, Churchill Way W, Basingstoke RG22 6PG, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.milestonesmuseum.org.uk/",
+        "description": "The Milestones Museum is the concept of a museum streetscape taken to its logical extreme - the entire museum is an artificial streetscape of Victorian and 1930s Hampshire enclosed underneath a single large hangar. The entire place is inhabited by concerningly lifelike mannequins living in a still and liminal world.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1120166,
+          51.26654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1922",
+        "name": "The National Museum of Computing",
+        "street": "Block H, Bletchley Park, Bletchley, Milton Keynes MK3 6EB, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.tnmoc.org/",
+        "description": "Bletchley Park was the first purpose-built computer center ever built, and was home to the Bombe and Colossus computers which cracked the Nazis' Enigma code during WW2. Bletchley Park is now home to replicas of the Bombe, Colossus, EDSAC (1947) computers. There's also the Harwell Dekatron, a machine which used revolving plasma (Dekatron tubes) as registers for computation. There's a ton of old computers here, including mainframes from ages past.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7438352,
+          51.9984241
+        ]
+      }
     }
   ]
 }
