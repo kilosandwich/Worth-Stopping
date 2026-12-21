@@ -38537,6 +38537,106 @@
           51.9984241
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1923",
+        "name": "Grimsby Fishing Heritage Centre",
+        "street": "Alexandra Dock, Grimsby DN31 1UZ, United Kingdom",
+        "country": "GBR",
+        "website": "https://fishingheritage.com/",
+        "description": "400 trawlers used to work in Grimsby, now only around 5 remain. The Grimsby Fishing Heritage Centre takes a bleakly realistic look at fishing in what was once the largest and busiest fishing port in the world. Featuring tours of the 1957 fishing trawler Ross Tiger, and impressive recreations of Grimsby fishing life.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0848304,
+          53.5690492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1924",
+        "name": "Fort Nelson, Hampshire",
+        "street": "Fort Nelson, Portsdown Hill Rd, Portchester, Fareham PO17 6AN, United Kingdom",
+        "country": "GBR",
+        "website": "https://royalarmouries.org/venue/fort-nelson/",
+        "description": "Royal Armouries: Fort Nelson is home to the United Kingdom's artillery museum (at least until the Royal Artillery Museum opens a new facility). Featuring: the 1464 super-sized Dardanelles Gun, a railway howitzer, various cannons looted from countries Britain beat up, and confiscated pieces of Saddam Hussein's Project Bablyon Space Gun. It's also an 1860s era fort, akin to an American Civil War era fort.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1398871,
+          50.860927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1925",
+        "name": "Royal Armouries Museum",
+        "street": "Armouries Dr, Leeds LS10 1LT, United Kingdom",
+        "country": "GBR",
+        "website": "53.7919264,-1.5327",
+        "description": "The United Kingdom has fought just about every country on the planet at every point in history- meaning the armor collection they looted is international in scope. Featuring jousting armor, the armor of kings, horse armor, elephant armor, every variety of sharp/pointy weapon, and modern firearms.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5327,
+          53.7919264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1926",
+        "name": "Palacio Real de Madrid",
+        "street": "Centro, 28071 Madrid, Spain",
+        "country": "ESP",
+        "website": "https://www.patrimonionacional.es/visita/palacio-real-de-madrid",
+        "description": "The Royal Palace of Madrid was built when the Spanish Empire was at its height - when gold poured in from the Americas, and Spanish ships commanded the seas. The Palace is also home to two museums: the art museum of Galería de las Colecciones Reales, and the armor and weapon collection of Real Armería de Madrid.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7144776,
+          40.4179189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1927",
+        "name": "Western Approaches Museum",
+        "street": "1-3 Rumford St, Liverpool L2 8SZ, United Kingdom",
+        "country": "GBR",
+        "website": "https://liverpoolwarmuseum.co.uk/",
+        "description": "During WW2 Britain supply convoys were hunted by Nazi submarines, and the Western Approaches Command was tasked with coordinating the Royal Navy from a reinforced bunker in the heart of Liverpool. The command bunker looks what you would expect a military command bunker to look like, and also features recreations of Liverpool streets during the war.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9931384,
+          53.4074648
+        ]
+      }
     }
   ]
 }
