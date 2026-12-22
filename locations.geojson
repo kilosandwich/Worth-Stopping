@@ -16836,7 +16836,7 @@
         "street": "Hack Green Secret Nuclear Bunker, Hack House, Lane CW5 8BL, United Kingdom",
         "country": "GBR",
         "website": "http://www.hackgreen.co.uk/",
-        "description": "The United Kingdom built bunkers to allow continuity of government in the event of nuclear armageddon. Now you can tour this bunker and learn about what the British expected of a nuclear war.",
+        "description": "The United Kingdom modernized Hack Green in the 1950s as part of its ROTOR air defense program, and to allow continuity of local government in the event of nuclear Armageddon. Now you can tour this bunker and learn about what the British expected of a nuclear war.",
         "worth stopping": true,
         "museum": true
       },
@@ -17076,7 +17076,7 @@
         "street": "Kelvedon Hatch, Brentwood CM15 0LA, United Kingdom",
         "country": "GBR",
         "website": "http://www.secretnuclearbunker.com/",
-        "description": "Located beneath a bungalow is a bunker designed to resist nuclear attack for the purpose of continuity of government in the event of a nuclear holocaust. Preparing for the end of the world will always be cool until the world actually ends.",
+        "description": "Located beneath a bungalow is a bunker designed to resist nuclear attack for the purpose of continuity of local government in the event of a nuclear holocaust. Kelvedon Hatch Secret Nuclear Bunker was constructed as part of the UK's ROTOR air defense systems. Preparing for the end of the world will always be cool until the world actually ends.",
         "worth stopping": true,
         "museum": true
       },
@@ -29658,7 +29658,7 @@
         "country": "IRL",
         "website": "http://www.emeraldpark.ie/",
         "description": "This is the largest amusement park in Ireland, and also one of the newest amusement parks in Europe. Featuring 6 rollercoasters and a log flume.",
-        "local attractions": true,
+        "worth stopping": true,
         "amusement park": true
       },
       "geometry": {
@@ -38066,7 +38066,7 @@
         "street": "Exhibition Rd, South Kensington, London SW7 2DD, United Kingdom",
         "country": "GBR",
         "website": "https://www.sciencemuseum.org.uk/",
-        "description": "England was the center of the Industrial Revolution and English inventors pioneered most modern technology until surpassed by the United States. The museum features 1814 Puffing Billy - the oldest surviving locomotive, an extensive clock museum, the mechanical computer which was the foundation of all modern computing(the difference engine), various engines and industrial equipment, and some rockets and the Apollo 10 capsule.",
+        "description": "England was the center of the Industrial Revolution and English inventors pioneered most modern technology until surpassed by the United States. The museum features 1814 Puffing Billy - the oldest surviving locomotive, an extensive clock museum, the mechanical computer which was the foundation of all modern computing(the difference engine), the first aircraft to complete a transatlantic flight, various engines and industrial equipment, and some rockets and the Apollo 10 capsule.",
         "worth stopping": true,
         "museum": true
       },
@@ -38635,6 +38635,166 @@
         "coordinates": [
           -2.9931384,
           53.4074648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1928",
+        "name": "National Museum of Scotland",
+        "street": "Chambers St, Edinburgh EH1 1JF, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.nms.ac.uk/national-museum-of-scotland/",
+        "description": "While the English were off looting the world and inventing most modern technology, the Scottish were right there looting alongside them. The National Museum of Scotland is Scotland's version of The British Museum, and features: the world's second oldest locomotive the 1815 Wylam Dilly, the world's oldest guillotine, the remains of Dolly the sheep - the first clone, the first color television, and archaeological artifacts from around the world (particularly from Scotland).",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1898495,
+          55.946999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1929",
+        "name": "Scotland's Secret Bunker",
+        "street": "Scotland's Secret Bunker, St Andrews KY16 8QH, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.secretbunker.co.uk/",
+        "description": "This nuclear bunker was originally established as part of the ROTOR air defense system in the 1950s, but was later converted into an emergency command shelter meant to maintain local control after a nuclear attack. This nuclear bunker is now available for tour.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6989114,
+          56.2705287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1930",
+        "name": "York Cold War Bunker",
+        "street": "Monument Cl, Holgate, York YO24 4HT, United Kingdom",
+        "country": "GBR",
+        "website": "http://www.english-heritage.org.uk/visit/places/york-cold-war-bunker",
+        "description": "Unlike other nuclear bunkers in the UK, York Cold War Bunker's sole purpose was monitoring and tracking nuclear explosions and subsequent fallout, coordinating observation from smaller observation posts across the United Kingdom. Tours by booked appointment only.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1168608,
+          53.9569111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1931",
+        "name": "Drakelow Tunnels",
+        "street": "Kingsford Ln, Kidderminster DY11 5SL, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.drakelowtunnels.co.uk/",
+        "description": "The Drakelow Tunnels were initially built during WW2 for the protected production of aircraft engines, and were redeveloped during the Cold War as a nuclear bunker that would act as a Regional Seat of Government during a nuclear war. Tours for Drakelow Tunnels Museum must be reserved ahead of time.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2661396,
+          52.4271099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1932",
+        "name": "Laxey Wheel",
+        "street": "Mines Rd, Laxey, Isle of Man IM4 7NL, Isle of Man",
+        "country": "GBR",
+        "website": "http://www.manxnationalheritage.im/",
+        "description": "The Laxey Wheel is the largest waterwheel in the world (72ft diameter), it's big, it's red, and it still pumps water. There's nothing else here at the wheel except the really big wheel. It's very big.",
+        "local attractions": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.4077729,
+          54.2386034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1933",
+        "name": "Shuttleworth Collection",
+        "street": "Alder Dr, Biggleswade SG18 9DT, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.shuttleworth.org/",
+        "description": "The Shuttleworth collection operates the world's oldest airworthy aircraft - a Bleriot XI. The other 50+ aircraft and 30+ vehicles here are also still kept in operational condition. It's like King Edward VII never passed.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3227023,
+          52.0888274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1934",
+        "name": "Eden Camp Museum",
+        "street": "Malton YO17 6RT, United Kingdom",
+        "country": "GBR",
+        "website": "https://edencamp.co.uk/",
+        "description": "Eden Camp is a WW2 prisoner-of-war camp that has been transformed into a living history museum - featuring a Blitz air raid simulator. There's also various WW2 vehicles - including notably human torpedoes and motorized canoes.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7811973,
+          54.1519018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "uid": "1935",
+        "name": "Ulster Transport Museum",
+        "street": "150 Bangor Rd, Holywood BT18 0EY, United Kingdom",
+        "country": "GBR",
+        "website": "https://www.ulstertransportmuseum.org/",
+        "description": "Northern Ireland stubbornly maintained its own transportation industry despite being part of the British Empire, with its own automotive, aircraft, shipbuilding, and rail manufacturers. Loving examples of only Northern Ireland heritage have been preserved here, including the prototype DeLorean, buses that were hijacked and burned during the troubles (rebuilt), locally produced armored cars used to put down the Catholics,  the Short SC. 1 experimental VTOL aircraft, 40 or so pieces of railway rolling stock and trams (including the GSR Class 800 - most powerful steam locomotive ever run in Northern Ireland), and the Ferguson tractor with its revolutionary 3-point hookup.",
+        "worth stopping": true,
+        "museum": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8021592,
+          54.6543276
         ]
       }
     }
